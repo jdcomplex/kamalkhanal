@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://kamalkhanal.com.np/apps/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21,6 +21,18 @@
   <url>
     <loc>https://kamalkhanal.com.np/apps/ludo-carnival/privacy/</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://kamalkhanal.com.np/apps/bagh-chal/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kamalkhanal.com.np/apps/bagh-chal/privacy/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
